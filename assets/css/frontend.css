@@ -1,0 +1,29 @@
+.rclsh-appointment-page {
+    max-width: 760px;
+    margin-inline: auto;
+}
+.rclsh-booking-form {
+    display: grid;
+    gap: 12px;
+}
+.rclsh-booking-form label > input,
+.rclsh-booking-form label > textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+.rclsh-booking-form button {
+    justify-self: start;
+}
+.rclsh-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+.rclsh-summary {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
+}
